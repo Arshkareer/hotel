@@ -1,0 +1,21 @@
+{
+  "blocked_rooms": [
+    "102",
+    "202",
+    "302",
+    "402"
+  ],
+  "vacate_rooms": [
+    "102",
+    "202",
+    "302",
+    "402"
+  ],
+  "max_cleaners": 2,
+  "repair_available": true,
+  "force_assign": {},
+  "booking_rooms": {},
+  "clean_first": [],
+  "repair_now": [],
+  "release_at": 0
+}

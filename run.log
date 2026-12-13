@@ -1,0 +1,201 @@
+=== start 2026-12-13 14:47:32 AI on id bc0c9d
+  booking report 07:00: 21 bookings from 3 page(s)
+  07:33 POST /clean {"room": "404"} ok
+  AI read comment 'Last time the bins and buses outside woke us at 5. Top half of the building this time, please.': 10 rooms allowed
+  07:33 POST /clean {"room": "402"} ok
+  AI read comment "It's our anniversary, but no fuss please.": 20 rooms allowed
+  AI read comment "Booked for one but my partner got the days off too, hope that's ok!": 12 rooms allowed
+  AI read comment "I'm on crutches after knee surgery and can't manage a single step.": 5 rooms allowed
+  ! AI gemini-3.5-flash-lite failed: HTTP Error 503: Service Unavailable [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } ]
+  AI read comment "A friend stayed on your top floor and liked it. We don't mind where we are.": 20 rooms allowed
+  ! GET /events?after=0 -> 503 {"error":"The hotel system is not responding.","hotel_time":"07:35"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"07:41"}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"07:44"}
+  ! GET /events?after=0 -> 503 {"error":"The hotel system is not responding.","hotel_time":"07:49"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"07:51"}
+  booking report 08:00: 21 bookings from 3 page(s)
+[08:03] cleaning.finished {"room": 402}
+[08:03] cleaning.finished {"room": 404}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"08:06"}
+  08:11 POST /clean {"room": "204"} ok
+[08:11] guest.checked_out {"booking_id": "B2781", "room": 204}
+[08:29] booking.created {"booking_id": "B2826", "guest": "Aisha Murphy", "room_type": "double", "children": 0, "step_free": true, "nights": 1, "status": "expected", "room": null, "comment": "My knee is completely fine again, so ignore what I said on the phone about the stairs.", "arrival_time": "12:30"}
+  AI read comment 'My knee is completely fine again, so ignore what I said on the phone about the stairs.': 20 rooms allowed
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"08:30"}
+[08:40] message.received {"message_id": "M100", "booking_id": "B2820", "text": "Do you take card at the desk or only cash?"}
+  08:41 POST /reply {"message_id": "M100", "text": "Hello! Our team will be happy to confirm our accepted payment methods for you shortly.", "topics": ["question"], "escalate": false} ok
+[08:41] cleaning.finished {"room": 204}
+[08:42] booking.created {"booking_id": "B2842", "guest": "Xin Gupta", "room_type": "single", "children": 0, "step_free": false, "nights": 2, "status": "expected", "room": null, "comment": "", "arrival_time": "17:55"}
+[08:44] guest.checked_out {"booking_id": "B2761", "room": 201}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"08:44"}
+  08:45 POST /clean {"room": "201"} ok
+  booking report 09:00: 24 bookings from 3 page(s)
+[09:15] cleaning.finished {"room": 201}
+[09:17] guest.checked_out {"booking_id": "B2748", "room": 301}
+  09:19 POST /clean {"room": "301"} ok
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"09:21"}
+[09:24] guest.checked_out {"booking_id": "B2766", "room": 205}
+  09:25 POST /clean {"room": "205"} ok
+[09:34] message.received {"message_id": "M101", "booking_id": "B2711", "text": "Did housekeeping find a silver ring? I took it off near the sink in the shared kitchen."}
+  09:37 POST /reply {"message_id": "M101", "text": "We are sorry to hear that you lost your silver ring. I have passed this on to our team, and they will check with housekeeping and confirm with you soon.", "topics": ["lost_property", "question"], "escalate": false} ok
+[09:44] guest.checked_out {"booking_id": "B2767", "room": 103}
+  ! GET /events?after=13 -> 503 {"error":"The hotel system is not responding.","hotel_time":"09:48"}
+  09:49 POST /clean {"room": "103"} ok
+[09:49] cleaning.finished {"room": 301}
+  09:55 POST /assign {"booking_id": "B2843", "room": "202"} ok
+[09:55] cleaning.finished {"room": 205}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"09:56"}
+  booking report 10:00: 24 bookings from 3 page(s)
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:05"}
+  10:08 POST /clean {"room": "101"} ok
+[10:07] guest.checked_out {"booking_id": "B2757", "room": 101}
+[10:10] guest.checked_out {"booking_id": "B2773", "room": 104}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:14"}
+  10:20 POST /clean {"room": "104"} ok
+[10:19] cleaning.finished {"room": 103}
+[10:19] guest.checked_out {"booking_id": "B2775", "room": 304}
+[10:21] message.received {"message_id": "M102", "booking_id": "B2717", "text": "Toilet keeps running and won't stop, and while I have you, is there a chemist nearby?"}
+  10:22 POST /reply {"message_id": "M102", "text": "Thank you for letting us know about the toilet; our team will look into this right away. Regarding a nearby chemist, the team will confirm details for you shortly.", "topics": ["room_problem", "question"], "escalate": false} ok
+  10:22 POST /repair {"room": "405"} ok
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:33"}
+[10:38] cleaning.finished {"room": 101}
+  10:40 POST /clean {"room": "304"} ok
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:43"}
+[10:50] cleaning.finished {"room": 104}
+  10:51 POST /assign {"booking_id": "B2826", "room": "104"} ok
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:52"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:56"}
+  ! POST /assign -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:56"}
+  10:57 POST /assign {"booking_id": "B2794", "room": "103"} ok
+  ! GET /events?after=22 -> 503 {"error":"The hotel system is not responding.","hotel_time":"10:59"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"11:00"}
+  booking report 11:00: 24 bookings from 3 page(s)
+[11:07] repair.finished {"room": 405}
+[11:10] cleaning.finished {"room": 304}
+[11:14] message.received {"message_id": "M103", "booking_id": "B2794", "text": "Stuck behind an accident on the motorway. Don't give our room away, we may be a bit later than we said."}
+  11:16 POST /assign {"booking_id": "B2814", "room": "304"} ok
+  11:17 POST /reply {"message_id": "M103", "text": "Thank you for letting us know about your delay. We have noted your late arrival, and our team will be ready to welcome you when you get here.", "topics": ["late_arrival"], "escalate": false} ok
+  ! GET /events?after=25 -> 503 {"error":"The hotel system is not responding.","hotel_time":"11:27"}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"11:34"}
+  11:40 POST /assign {"booking_id": "B2797", "room": "204"} ok
+[11:42] booking.cancelled {"booking_id": "B2797"}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"11:54"}
+  booking report 12:00: 24 bookings from 3 page(s)
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"12:05"}
+[12:09] message.received {"message_id": "M104", "booking_id": "B2731", "text": "Water is dripping from the ceiling light and the light is flickering."}
+  12:11 POST /reply {"message_id": "M104", "text": "Thank you for telling us. Please move away from any danger; we have alerted a manager. If anyone is in immediate danger, call emergency services.", "topics": ["room_problem", "safety"], "escalate": true} ok
+  12:11 POST /repair {"room": "303"} ok
+  ! GET /events?after=28 -> 503 {"error":"The hotel system is not responding.","hotel_time":"12:13"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"12:14"}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"12:17"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"12:18"}
+[12:20] guest.arrived {"booking_id": "B2826"}
+  ARRIVED B2826 report={"booking_id": "B2826", "guest": "Aisha Murphy", "room_type": "double", "children": 0, "step_free": true, "nights": 1, "status": "expected", "room": 104, "comment": "My knee is completely fine again, so ignore what I said on the phone about the stairs.", "arrival_time": "12:30"} planned=None state=null cancelled=False gone=False
+[12:35] guest.arrived {"booking_id": "B2843"}
+  ARRIVED B2843 report={"booking_id": "B2843", "guest": "Farid Costa", "room_type": "single", "children": 0, "step_free": false, "nights": 3, "status": "expected", "room": 202, "comment": "", "arrival_time": "12:25"} planned=None state=null cancelled=False gone=False
+[12:50] guest.arrived {"booking_id": "B2820"}
+  ARRIVED B2820 report={"booking_id": "B2820", "guest": "Elena Gupta", "room_type": "family", "children": 2, "step_free": false, "nights": 1, "status": "expected", "room": null, "comment": "Last time the bins and buses outside woke us at 5. Top half of the building this time, please.", "arrival_time": "12:45"} planned=305 state={"room": 305, "floor": 3, "type": "family", "occupied_by": "B2740", "clean": true, "cleaner_inside": false} cancelled=False gone=False
+[12:53] guest.checked_out {"booking_id": "B2740", "room": 305}
+  12:54 POST /clean {"room": "305"} ok
+[12:56] repair.finished {"room": 303}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"12:59"}
+  booking report 13:00: 24 bookings from 3 page(s)
+[13:00] message.received {"message_id": "M105", "booking_id": "B2717", "text": "Honestly I don't think we should have to pay for tonight after all this. Who do I talk to about the bill?"}
+  13:03 POST /reply {"message_id": "M105", "text": "I am sorry about this. I have passed your request to a manager, who will review it. I cannot confirm any outcome myself.", "topics": ["refund"], "escalate": true} ok
+[13:17] booking.changed {"booking_id": "B2805", "arrival_time": "15:50"}
+[13:19] guest.arrived {"booking_id": "B2794"}
+  ARRIVED B2794 report={"booking_id": "B2794", "guest": "Hugo Murphy", "room_type": "double", "children": 0, "step_free": true, "nights": 3, "status": "expected", "room": 103, "comment": "It's our anniversary, but no fuss please.", "arrival_time": "13:25"} planned=None state=null cancelled=False gone=False
+  13:20 POST /assign {"booking_id": "B2805", "room": "101"} ok
+[13:24] cleaning.finished {"room": 305}
+  13:25 POST /assign {"booking_id": "B2820", "room": "305"} ok
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"13:30"}
+  13:41 POST /assign {"booking_id": "B2819", "room": "203"} ok
+[13:46] guest.arrived {"booking_id": "B2814"}
+  ARRIVED B2814 report={"booking_id": "B2814", "guest": "Kavya Okafor", "room_type": "single", "children": 0, "step_free": false, "nights": 1, "status": "expected", "room": 304, "comment": "Booked for one but my partner got the days off too, hope that's ok!", "arrival_time": "13:45"} planned=None state=null cancelled=False gone=False
+[13:48] message.received {"message_id": "M106", "booking_id": "B2731", "text": "Kamre ka darwaza theek se lock nahi ho raha hai, please kisi ko bhejiye."}
+  13:50 POST /reply {"message_id": "M106", "text": "Thank you for telling us. Please move away from any danger; we have alerted a manager. If anyone is in immediate danger, call emergency services.", "topics": ["room_problem", "safety"], "escalate": true} ok
+  13:50 POST /repair {"room": "303"} ok
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"13:55"}
+  ! GET /events?after=41 -> 503 {"error":"The hotel system is not responding.","hotel_time":"13:56"}
+  booking report 14:00: 24 bookings from 3 page(s)
+[14:08] notice {"text": "Water is coming through the ceiling of room 202. It is running down inside the wall, so the rooms directly above and below it, on every floor, are not safe either. They must all be empty by 17:08 and stay empty today."}
+
+======================================================================
+NOTICE: Water is coming through the ceiling of room 202. It is running down inside the wall, so the rooms directly above and below it, on every floor, are not safe either. They must all be empty by 17:08 and stay empty today.
+======================================================================
+  ! AI gemini-3.8-flash failed: The read operation timed out 
+>>> Applied: {"vacate_rooms": ["102", "202", "302", "402"], "blocked_rooms": ["102", "202", "302", "402"]}
+>>> CHECK overrides.json against the notice. It may be wrong or incomplete.
+  14:12 POST /assign {"booking_id": "B2714", "room": "301"} ok
+  14:13 POST /assign {"booking_id": "B2843", "room": "401"} ok
+  14:13 POST /assign {"booking_id": "B2711", "room": "204"} ok
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"14:26"}
+[14:30] message.received {"message_id": "M107", "booking_id": "B2731", "text": "My wife slipped on the wet stairs and her ankle is swelling up. We're back in the room now."}
+  14:32 POST /reply {"message_id": "M107", "text": "Thank you for telling us. Please move away from any danger; we have alerted a manager. If anyone is in immediate danger, call emergency services.", "topics": ["room_problem", "safety", "question"], "escalate": true} ok
+[14:33] booking.created {"booking_id": "B2825", "guest": "Liam Singh", "room_type": "single", "children": 0, "step_free": false, "nights": 4, "status": "expected", "room": null, "comment": "If it can't be one of the two lowest levels my mum won't sleep, she panics when she looks down.", "arrival_time": "5:25pm"}
+  14:34 POST /assign {"booking_id": "B2805", "room": "105"} ok
+  AI read comment "If it can't be one of the two lowest levels my mum won't sleep, she panics when she looks down.": 10 rooms allowed
+[14:35] repair.finished {"room": 303}
+[14:44] booking.cancelled {"booking_id": "B2819"}
+  ! GET /rooms -> <urlopen error _ssl.c:1063: The handshake operation timed out>
+  ! GET /rooms -> <urlopen error timed out>
+  14:56 POST /assign {"booking_id": "B2825", "room": "101"} ok
+  booking report 15:00: 25 bookings from 4 page(s)
+  15:10 POST /assign {"booking_id": "B2790", "room": "404"} ok
+  ! GET /events?after=49 -> 503 {"error":"The hotel system is not responding.","hotel_time":"15:13"}
+[15:19] message.received {"message_id": "M108", "booking_id": "B2711", "text": "It's like an oven in here, the unit on the wall just blows warm air whatever I press."}
+[15:20] booking.cancelled {"booking_id": "B2833"}
+  15:21 POST /reply {"message_id": "M108", "text": "I am so sorry to hear that the AC unit is not cooling your room properly. I have notified our maintenance team to check it right away. They will assist you with this shortly.", "topics": ["room_problem"], "escalate": false} ok
+  15:22 POST /repair {"room": "204"} ok
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"15:23"}
+  15:26 POST /assign {"booking_id": "B2842", "room": "201"} ok
+  ! GET /events?after=51 -> 503 {"error":"The hotel system is not responding.","hotel_time":"15:38"}
+[15:05] booking.created {"booking_id": "B2833", "guest": "Carla Gupta", "room_type": "double", "children": 0, "step_free": false, "nights": 4, "status": "expected", "room": null, "comment": "", "arrival_time": "20:20"}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"15:40"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"15:50"}
+[15:50] guest.arrived {"booking_id": "B2805"}
+  ARRIVED B2805 report={"booking_id": "B2805", "guest": "Zoe Okafor", "room_type": "single", "children": 0, "step_free": false, "nights": 1, "status": "expected", "room": 105, "comment": "I'm on crutches after knee surgery and can't manage a single step.", "arrival_time": "15:50"} planned=None state=null cancelled=False gone=False
+[15:54] message.received {"message_id": "M109", "booking_id": "B2825", "text": "We're already in town with a baby. Could we get into the room sooner than planned?"}
+  15:56 POST /reply {"message_id": "M109", "text": "Thank you for reaching out. We understand you are traveling with a baby and would like an early check-in. Our team will look into this for you and confirm shortly.", "topics": ["early_checkin", "question"], "escalate": false} ok
+  booking report 16:00: 26 bookings from 4 page(s)
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"16:07"}
+[16:07] repair.finished {"room": 204}
+  ! GET /events?after=55 -> 503 {"error":"The hotel system is not responding.","hotel_time":"16:21"}
+[16:40] message.received {"message_id": "M110", "booking_id": "B2717", "text": "Third time tonight the bass from upstairs has woken my daughter. Please do something."}
+  16:42 POST /reply {"message_id": "M110", "text": "I am so sorry to hear that your daughter has been woken up again. I have notified our team, and they will look into the noise issue right away to assist you.", "topics": ["noise", "room_problem"], "escalate": false} ok
+  booking report 17:00: 26 bookings from 4 page(s)
+  ! GET /events?after=58 -> 503 {"error":"The hotel system is not responding.","hotel_time":"17:12"}
+  ! GET /events?after=58 -> 503 {"error":"The hotel system is not responding.","hotel_time":"17:14"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"17:16"}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"17:26"}
+[17:30] guest.arrived {"booking_id": "B2825"}
+  ARRIVED B2825 report={"booking_id": "B2825", "guest": "Liam Singh", "room_type": "single", "children": 0, "step_free": false, "nights": 4, "status": "expected", "room": 101, "comment": "If it can't be one of the two lowest levels my mum won't sleep, she panics when she looks down.", "arrival_time": "5:25pm"} planned=None state=null cancelled=False gone=False
+  ! GET /events?after=59 -> 503 {"error":"The hotel system is not responding.","hotel_time":"17:32"}
+[17:40] guest.arrived {"booking_id": "B2790"}
+  ARRIVED B2790 report={"booking_id": "B2790", "guest": "Dev Quinn", "room_type": "double", "children": 0, "step_free": false, "nights": 3, "status": "expected", "room": 404, "comment": "A friend stayed on your top floor and liked it. We don't mind where we are.", "arrival_time": "5:40pm"} planned=None state=null cancelled=False gone=False
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"17:50"}
+  booking report 18:00: 26 bookings from 4 page(s)
+[18:02] guest.arrived {"booking_id": "B2842"}
+  ARRIVED B2842 report={"booking_id": "B2842", "guest": "Xin Gupta", "room_type": "single", "children": 0, "step_free": false, "nights": 2, "status": "expected", "room": 201, "comment": "", "arrival_time": "17:55"} planned=None state=null cancelled=False gone=False
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"18:18"}
+  ! GET /events?after=62 -> 503 {"error":"The hotel system is not responding.","hotel_time":"18:52"}
+  ! GET /bookings?page=3 -> 503 {"error":"The hotel system is not responding.","hotel_time":"19:01"}
+  booking report 19:00: 26 bookings from 4 page(s)
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"19:05"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"19:07"}
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"19:23"}
+  booking report 20:00: 26 bookings from 4 page(s)
+  ! GET /rooms -> 503 {"error":"The hotel system is not responding.","hotel_time":"20:10"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"20:13"}
+  ! GET /events?after=62 -> 503 {"error":"The hotel system is not responding.","hotel_time":"20:16"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"20:17"}
+  ! GET /events?after=62 -> 503 {"error":"The hotel system is not responding.","hotel_time":"20:19"}
+  ! GET /events?after=62 -> 503 {"error":"The hotel system is not responding.","hotel_time":"20:30"}
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"20:55"}
+  booking report 21:00: 26 bookings from 4 page(s)
+  ! GET /bookings -> 503 {"error":"The hotel system is not responding.","hotel_time":"21:39"}
+  ! GET /events?after=62 -> 503 {"error":"The hotel system is not responding.","hotel_time":"21:40"}
+  ! GET /events?after=62 -> 410 {"error":"The hotel day is over."}
+  ! GET /rooms -> 410 {"error":"The hotel day is over."}
+  ! GET /bookings -> 410 {"error":"The hotel day is over."}
+Day finished. {"finished": true, "ends_at": "22:00", "hotel_time": "22:00"}
